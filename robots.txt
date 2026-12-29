@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://direct-meds.onrender.com/sitemap.xml
